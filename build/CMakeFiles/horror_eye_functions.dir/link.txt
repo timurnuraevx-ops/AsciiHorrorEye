@@ -1,0 +1,2 @@
+/usr/bin/ar qc libhorror_eye_functions.a CMakeFiles/horror_eye_functions.dir/src/EyeGenerator.cpp.o CMakeFiles/horror_eye_functions.dir/src/EyeSpecs.cpp.o CMakeFiles/horror_eye_functions.dir/src/Colorizer.cpp.o CMakeFiles/horror_eye_functions.dir/src/TerminalRenderer.cpp.o CMakeFiles/horror_eye_functions.dir/src/EyeAnimation.cpp.o CMakeFiles/horror_eye_functions.dir/src/MouseController.cpp.o
+/usr/bin/ranlib libhorror_eye_functions.a

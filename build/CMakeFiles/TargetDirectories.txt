@@ -1,0 +1,4 @@
+/home/timurn/HorrorEye/build/CMakeFiles/horror_eye_functions.dir
+/home/timurn/HorrorEye/build/CMakeFiles/main.dir
+/home/timurn/HorrorEye/build/CMakeFiles/edit_cache.dir
+/home/timurn/HorrorEye/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,35 @@
+{
+    "window" : {
+        "width" : 280,
+        "height" : 65
+    },
+    "geometry" : {
+        "bottom ellypse b" : 24,
+        "top ellypse b" : 30,
+        "ellypse a" : 80,
+        "eye radius" : 15,
+        "pupil radius" : 6,
+        "highlight size" : 3
+    },
+    "Stilistics" : {
+        "symbols" : ".:-_/|!+=qrhw%&@#",
+        "background" : "255000005",
+        "highlight" : "255255255",
+        "sclera" : {
+            "b" : "255255255",
+            "a" : "150150150"
+        },
+        "iris" : {
+            "a" : "255160040",
+            "b" : "100000000"
+        },
+        "eyelid" : "255160040"
+    },
+    "Animation" : {
+        "blink shots" : 7,
+        "fps" : 30,
+        "shots before blink" : 50,
+        "shots before tremble" : 20,
+        "tremble shots" : 2
+    }
+}
